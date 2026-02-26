@@ -1,0 +1,10 @@
+{
+    "用户1": {
+        "room": null,
+        "online": false
+    },
+    "用户2": {
+        "room": null,
+        "online": false
+    }
+}
